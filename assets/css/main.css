@@ -3510,6 +3510,7 @@ input, select, textarea {
 
 	.game-card-icon[href^="https://store.steampowered.com/"],
 	.game-card-icon[href^="https://github.com/"],
+	.game-card-icon[href^="https://arturvo.itch.io/"],
 	.game-card-icon[aria-label="Work in progress"] {
 		border-radius: 0;
 		background: rgba(21, 24, 32, 0.5);
